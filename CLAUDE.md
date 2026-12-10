@@ -12,7 +12,7 @@ If either fails, stop and tell the user to finish the CMDB step on the One-click
 
 ## Run
 ```
-cd cmdb-load && npm i playwright-core && npx playwright-core install chromium-headless-shell
+npm i playwright-core && npx playwright-core install chromium-headless-shell
 export EXE=$(ls -d ~/Library/Caches/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell | tail -1)
 export NODE_PATH=$PWD/node_modules
 node load-cmdb.js <alias>            # ~12 min, run in background and wait; exit code 3 = at least one file failed
