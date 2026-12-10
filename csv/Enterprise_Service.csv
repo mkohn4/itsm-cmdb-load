@@ -1,0 +1,6 @@
+Config Item Type,Asset Name,Business Criticality
+Enterprise Service,Enterprise VPN Service,High
+Enterprise Service,Dashboard Service,High
+Enterprise Service,Email Service,High
+Enterprise Service,Core Banking Service,High
+Enterprise Service,Mobile Banking App,High

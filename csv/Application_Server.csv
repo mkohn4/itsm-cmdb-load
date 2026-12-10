@@ -1,0 +1,5 @@
+Config Item Type,Asset Name,Business Criticality,Device Name,IP Address,MAC Address,Host Name
+Application Server,VPN Gateway Cluster,Medium,VPN Gateway Cluster,101:34:112:01,B4:6F:E4:E3:DE:EF,appserver.domain.com
+Application Server,RADIUS Server,High,RADIUS Server,101:34:112:02,9A:7E:67:2B:48:BD,appserver1.domain.com
+Application Server,RADIUS Replica Server,High,RADIUS Replica Server,101:34:112:03,06:FB:15:8C:5D:E8,appserver2.domain.com
+Application Server,Messaging Server (Kafka),High,Messaging Server (Kafka),101:34:112:04,56:EE:36:AA:ED:A0,appserver3.domain.com

@@ -1,0 +1,3 @@
+Config Item Type,Asset Name,Business Criticality,MAC Address
+Network Device,ISP Router,High,43::43::TY::42::12
+Network Device,F5 Big-IP Load Balancer,High,43::43::TY::42::21

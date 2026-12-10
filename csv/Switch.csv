@@ -1,0 +1,5 @@
+Config Item Type,Asset Name,Business Criticality,MAC Address
+Switch,Cisco Nexus 9300 Switch,Medium,45::21::55::FS::21
+Switch,Cisco Nexus 9200 Switch,Medium,45::21::55::FS::22
+Switch,Cisco Nexus 9000 Core Switch,Medium,45::21::55::FS::23
+Switch,Cisco Catalyst 9300 Switch,Medium,45::21::55::FS::24

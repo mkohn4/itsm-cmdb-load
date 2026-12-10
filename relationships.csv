@@ -1,0 +1,50 @@
+Source CI,Relationship Type,Target CI
+Enterprise VPN Service,Depends On,VPN Authentication Portal
+Enterprise VPN Service,Depends On,VPN Gateway Cluster
+Enterprise VPN Service,Depends On,Active Directory Domain Controller
+Enterprise VPN Service,Depends On,Palo Alto Firewall
+Email Service,Depends On,Office 365
+Email Service,Depends On,Active Directory Domain Controller
+Dashboard Service,Depends On,Sharepoint
+Core Banking Service,Depends On,Core Ledger Processing App
+Core Banking Service,Depends On,Mobile Banking App
+Core Banking Service,Depends On,Messaging Server (Kafka)
+Office 365,Depends On,Teams
+Office 365,Depends On,Sharepoint
+VPN Authentication Portal,Authenticated By,RADIUS Server
+VPN Authentication Portal,Authenticated By,RADIUS Replica Server
+VPN Client Application,Connected To,VPN Gateway Cluster
+Cisco AnyConnect Mobile App,Connected To,VPN Gateway Cluster
+Symantec Endpoint Security,Depends On,Active Directory Domain Controller
+Citrix Workspace App,Depends On,Active Directory Domain Controller
+RADIUS Server,Authenticated By,Active Directory Domain Controller
+RADIUS Replica Server,Authenticated By,Active Directory Domain Controller
+VPN Gateway Cluster,Hosted On,Dell PowerEdge R740
+RADIUS Server,Hosted On,Dell PowerEdge R740
+RADIUS Replica Server,Hosted On,Dell PowerEdge R750
+Messaging Server (Kafka),Hosted On,Dell PowerEdge R750
+Core Ledger Processing App,Runs On,Dell PowerEdge R750
+Core Ledger Processing App,Receives Data From,Messaging Server (Kafka)
+Mobile Banking App,Hosted On,Azure Cloud Subscription
+Mobile Banking App,Exchanges Data With,Core Ledger Processing App
+Dell PowerEdge R740,In Rack,Rack #5
+Dell PowerEdge R750,In Rack,Rack #5
+Active Directory Domain Controller,Hosted On,Dell PowerEdge R740
+Dell PowerEdge R740,Stored On,EMC Isilon NAS
+Dell PowerEdge R750,Stored On,EMC Isilon NAS
+EMC Isilon NAS,In Rack,Rack #5
+Cisco Nexus 9000 Core Switch,Physically Connected To,Palo Alto Firewall
+Palo Alto Firewall,Physically Connected To,ISP Router
+Cisco Nexus 9000 Core Switch,Physically Connected To,F5 Big-IP Load Balancer
+F5 Big-IP Load Balancer,Load Balancer For,VPN Gateway Cluster
+Cisco Nexus 9300 Switch,Physically Connected To,Cisco Nexus 9000 Core Switch
+Cisco Nexus 9200 Switch,Physically Connected To,Cisco Nexus 9000 Core Switch
+Dell PowerEdge R740,Physically Connected To,Cisco Nexus 9300 Switch
+Dell PowerEdge R750,Physically Connected To,Cisco Nexus 9200 Switch
+EMC Isilon NAS,Physically Connected To,Cisco Nexus 9300 Switch
+Cisco Catalyst 9300 Switch,Physically Connected To,Cisco Nexus 9000 Core Switch
+Dell Latitude 7420,Connected To,Cisco Catalyst 9300 Switch
+Canvas 16 Pro,Connected To,Cisco Catalyst 9300 Switch
+Aura 5 15,Connected To,Cisco Catalyst 9300 Switch
+Momentum H25 16,Connected To,Cisco Catalyst 9300 Switch
+Meridian 9450,Connected To,Cisco Catalyst 9300 Switch

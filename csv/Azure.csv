@@ -1,0 +1,2 @@
+Config Item Type,Asset Name,Business Criticality,IP Address,Resource Group,Subscription Id
+Azure,Azure Cloud Subscription,High,100.121.0.1,RG-Azure-prod,11111111-2222-3333-4444-555555555555
